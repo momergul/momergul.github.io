@@ -83,7 +83,7 @@ author:
   name             : "Mustafa Omer Gul"
   avatar           : "profile.jpg"
   bio              : "CS PhD Student at Cornell University"
-  location         : "New York City, USA"
+  location         : "Ithaca, USA"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=B_drSEgAAAAJ&hl=en&oi=ao"
@@ -176,16 +176,16 @@ kramdown:
 # Collections
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
     output: true
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 

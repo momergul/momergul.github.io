@@ -8,13 +8,21 @@ redirect_from:
   - /about.html
 ---
 
-Hello! I am a fourth-year CS PhD student at Cornell University fortunate to be advised by Profs. [Claire Cardie](https://www.cs.cornell.edu/home/cardie/) and [Tanya Goyal](https://tagoyal.github.io/). I am currently most excited about building models that can (i) understand and faithfully communicate the limitations of their knowledge and capabilities, and (ii) use this understanding to effectively collaborate with other models/humans and (iii) learn continually from these interactions. I also have longstanding interests in compositional reasoning, multimodality and pragmatics. I'm being supported by the 2026-2027 Bloomberg Data Science Ph.D. Fellowship.
+Hello! I am a fifth-year CS PhD student at Cornell University fortunate to be advised by Profs. [Claire Cardie](https://www.cs.cornell.edu/home/cardie/) and [Tanya Goyal](https://tagoyal.github.io/). I am currently most excited about building models that can (i) understand and faithfully communicate the limitations of their knowledge and capabilities, and (ii) use this understanding to effectively collaborate with other models/humans and (iii) learn continually from these interactions. I also have longstanding interests in compositional reasoning, multimodality and pragmatics. I'm being supported by the 2026-2027 Bloomberg Data Science Ph.D. Fellowship.
 
 Before this, I did my undergraduate and master's at Stanford University (CS BS '21, CS MS '21), where I had the privilege of being mentored by [Ranjay Krishna](http://www.ranjaykrishna.com/index.html) and, through him, work with Profs. [Fei-Fei Li](https://profiles.stanford.edu/fei-fei-li), [Michael Bernstein](https://hci.stanford.edu/msb/) and [Maneesh Agrawala](http://graphics.stanford.edu/~maneesh/). Outside of research, I can be found avidly consuming poetry books or watching movies. I was also heavily involved with theater for much of my life.
 
 You may contact me at mog29 at cornell dot edu
 
 ## Publications
+
+[MASH: Modeling Abstention via Selective Help-Seeking](https://arxiv.org/pdf/2510.01152)<br>
+**Mustafa Omer Gul**, Claire Cardie, and Tanya Goyal<br>
+ICML 2026
+
+[Updating Parametric Knowledge with Context Distillation Retains Post-Training Capabilities](https://arxiv.org/pdf/2602.16093)<br>
+Shankar Padmanabhan, **Mustafa Omer Gul**, and Tanya Goyal <br>
+ICML 2026 (**Spotlight**)
 
 [Retrospective Learning from Interactions](https://arxiv.org/pdf/2410.13852)<br>
 Zizhao Chen, **Mustafa Omer Gul**, Yiwei Chen, Gloria Geng, Anne Wu, and Yoav Artzi<br>
@@ -37,6 +45,6 @@ Mona Gandhi*, **Mustafa Omer Gul***, Eva Prakash, Madeleine Grunde-McLaughlin, R
 CVPR 2022
 
 ## Preprints
-[Pay-Per-Search Models are Abstention Models](https://arxiv.org/pdf/2510.01152)<br>
-**Mustafa Omer Gul**, Claire Cardie, and Tanya Goyal<br>
+[Towards User Simulators That Stay On Task And Still Sound Natural](https://arxiv.org/pdf/2610.31512)<br>
+**Mustafa Omer Gul**, Philippe Laban, Tanya Goyal, and Jennifer Neville<br>
 In submission.
